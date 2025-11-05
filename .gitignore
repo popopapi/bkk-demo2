@@ -1,12 +1,24 @@
 # macOS
 .DS_Store
 
-# Node
+# Node / Vite
 node_modules/
+**/node_modules/
 dist/
+**/dist/
+
+# Build outputs
+*.tsbuildinfo
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
 
 # Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+*.log
