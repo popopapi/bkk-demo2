@@ -5,6 +5,16 @@ A valós idejű adatok használatához **érvényes API kulcs** szükséges, ame
 
 ---
 
+## Telepítés és futtatás
+
+1. Klónozd a repót, majd lépj be a `web` mappába: `cd web`
+2. Telepítsd a függőségeket: `npm install`
+3. Hozz létre egy `.env` fájlt, és add meg benne a kulcsodat, például `VITE_BKK_API_KEY=SAJAT_KULCS`
+4. Indítsd a fejlesztői szervert: `npm run dev`
+5. Produkciós buildhez futtasd: `npm run build`
+
+---
+
 ## Elérhető adatforrások
 
 1. **FUTÁR API** – alkalmazásokból közvetlenül használható  
